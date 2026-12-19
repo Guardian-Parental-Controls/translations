@@ -1017,6 +1017,12 @@ pages:
     disable_bluetooth: Disable Bluetooth
     terminal_access: Terminal access
     block_terminal: Block terminal emulators and shells
+    network_and_portable_apps: Network access & portable apps
+    block_direct_network_access: Block direct network access
+    block_direct_network_access_hint: Blocks direct internet, LAN, and DNS access for this account; browsing is only available through the Guardian-managed browser.
+    block_smb_access: Block SMB file sharing
+    block_appimages: Block AppImage execution
+    block_portable_apps: Block portable apps
     support_message: Support message
     support_message_hint: Shown when a restricted action is blocked (max 500 characters).
     save_linux_restrictions: Save Linux Device Restrictions
@@ -1845,6 +1851,10 @@ tpl:
     error_410_gone: Error 410 Gone
     invitation_expired: Invitation Expired
     invitation_expired_guardian: Invitation Expired - Guardian
+  invite_redeem_confirm:
+    accept_profile_share: Accept profile share?
+    confirm_link_shared_child: Confirm to link this shared child profile to your parent account.
+    accept_invite: Accept invite
   onboarding:
     welcome_to_guardian_setup_your: Welcome to Guardian - Setup Your Account
   restrictions:
