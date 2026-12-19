@@ -552,6 +552,126 @@ js:
     reveal_the_escrowed_local_administrator: Reveal the escrowed local Administrator password? This action is logged.
     reveal_the_escrowed_supervisor_password: Reveal the escrowed supervisor password? This action is logged.
     apply_hardware_lockdown_settings_this: Apply hardware lockdown settings? This may change BIOS passwords and boot options.
+  device-files:
+    action_download: Download
+    action_open_folder: Open folder
+    action_preview: Preview
+    access_title: Allow file access on this device
+    access_desc: Android needs all-files access before Guardian can browse storage. Open Android settings, allow access for Guardian Agent, then return and refresh.
+    access_opened: Android settings opened. Turn on file access for Guardian Agent, then return and refresh.
+    access_not_opened: "Android settings couldn't be opened on this device. Open Android settings manually, allow file access for Guardian Agent, then return and refresh."
+    cancel: Cancel
+    cancel_upload: Cancel upload
+    clear_search: Clear search
+    count_page: 'Showing {start}–{end}'
+    count_range: 'Showing {start}–{end} of {total}'
+    download_ready_notice: '"{name}" is ready. If it did not save automatically, use Save in Transfers.'
+    empty_folder_desc: There are no files here to show.
+    empty_folder_title: This folder is empty
+    empty_search_desc: 'Nothing matched "{query}" in this folder and below.'
+    empty_search_title: No matching files
+    entry_unreadable: Can't open
+    error_agent_rejected: The device couldn't complete the request. Try again.
+    error_agent_timeout: The device didn't respond in time. Try again.
+    error_agent_unsupported: Update Guardian on this device to use the file browser.
+    error_canceled: The transfer was canceled.
+    error_conflict: A file or folder with that name already exists. Choose a different name or conflict option.
+    error_device_not_approved: This device still needs to be approved before files can be accessed.
+    error_device_offline: This device isn't connected right now. Try again when it's back online.
+    error_expired: This transfer expired. Start it again from the file list.
+    error_file_too_large: This file is larger than the allowed limit.
+    error_generic: Something went wrong. Try again.
+    error_invalid_path: That folder path isn't valid on this device.
+    error_io_error: The device couldn't read or write the file. It may be busy or unavailable.
+    error_http_500: Guardian had a temporary problem. Try again.
+    error_http_502: Guardian had a temporary problem. Try again.
+    error_http_503: Guardian had a temporary problem. Try again.
+    error_http_504: Guardian took too long to respond. Try again.
+    error_integrity_mismatch: The transfer couldn't be verified. Try again.
+    error_invalid_request: The request wasn't valid. Check the file name and try again.
+    error_invalid_result: The device sent an unexpected response. Try again.
+    error_network: "Couldn't reach Guardian. Check your connection and try again."
+    error_network_error: The device couldn't reach Guardian. Try again.
+    error_not_found: That file or folder could no longer be found.
+    error_not_ready: The device wasn't ready. Wait a moment and try again.
+    error_permission_denied: You don't have permission to do that with files on this device.
+    error_preview_too_large: This file is too large to preview. Download it instead.
+    error_source_changed: The file changed on the device during the transfer. Try again.
+    error_status: The request couldn't be completed. Try again.
+    error_timeout: The request took too long. Try again.
+    error_unauthorized: Please sign in again to continue.
+    error_unsupported_platform: File browsing isn't available for this kind of device.
+    error_upload_expired: The upload expired before it could be sent. Start the upload again.
+    folder_label: Folder
+    no_storages_desc: This device didn't report any storage that Guardian can browse. Make sure it is connected and up to date, then try again.
+    no_storages_title: No storage found
+    open_android_settings: Open Android settings
+    preview_canceled: Preview canceled.
+    preview_empty_file: This file is empty.
+    preview_failed: "This preview couldn't be prepared. Try again or download the file."
+    preview_iframe_title: 'Preview of {name}'
+    preview_loading: Preparing preview...
+    preview_loading_progress: 'Preparing preview... {percent}%'
+    preview_media_alt: 'Preview of {name}'
+    preview_media_failed: "This preview couldn't be shown. Download the file instead."
+    preview_truncated: This is the beginning of a large file. Download it to see everything.
+    preview_unsupported: This file type can't be previewed here. Download it to open it.
+    root_unavailable_desc: This storage can't be reached right now. Check that it is connected, then try again.
+    root_unavailable_title: Storage isn't available
+    search_empty: Enter a word or phrase to search for.
+    search_error_title: "Couldn't finish the search"
+    search_summary: '{count} result(s) for "{query}" · {scanned} items checked'
+    search_summary_truncated: '{count} result(s) for "{query}" · search stopped early after checking {scanned} items'
+    searching: 'Searching for "{query}"...'
+    sort_ascending: Sort ascending
+    sort_descending: Sort descending
+    state_load_error_title: "Couldn't load files"
+    state_no_browse_desc: Your account can upload files to this device, but it can't browse its folders. Ask a household owner or administrator for browse access.
+    state_no_browse_title: Browsing isn't allowed
+    state_no_permission_desc: Your account doesn't have permission to browse files on this device. Ask a household owner or administrator for access.
+    state_no_permission_title: No file access
+    state_offline_desc: Files can be browsed when this device is connected. Try again when it's back online.
+    state_offline_title: Device is offline
+    state_unsupported_desc: File browsing is available for Linux, Windows, and Android devices.
+    state_unsupported_title: Files aren't available on this device
+    storage_access_needed: access needed
+    storage_unavailable: unavailable
+    transfer_cancel: Cancel
+    transfer_connection_retry: Connection interrupted. Retrying...
+    transfer_dismiss: Dismiss
+    transfer_failed: "Didn't finish: {reason}"
+    transfer_failed_notice: '"{name}" didn''t finish: {reason}'
+    transfer_open_preview: Preview
+    transfer_operation_download: Download
+    transfer_operation_preview: Preview
+    transfer_operation_upload: Upload
+    transfer_percent: '{percent}%'
+    transfer_progress: '{percent}% · {done} of {total}'
+    transfer_progress_label: 'Transfer progress for {name}'
+    transfer_retry: Try again
+    transfer_save: Save
+    transfer_status_canceled: Canceled
+    transfer_status_done_download: Ready to save
+    transfer_status_done_preview: Ready to preview
+    transfer_status_done_upload: Saved to the device
+    transfer_status_downloading: Downloading from the device
+    transfer_status_expired: Expired. Start it again from the file list.
+    transfer_status_previewing: Preparing preview
+    transfer_status_queued: Waiting for the device...
+    transfer_status_uploading: Uploading to the device
+    transfer_unavailable: This transfer is no longer available. You can dismiss it.
+    transfer_upload_completed: '"{name}" was uploaded to the device.'
+    try_again: Try again
+    upload_canceled: Upload canceled.
+    upload_file_too_large: 'This file is larger than the {limit} limit.'
+    upload_name_invalid: "File names can't include slashes or control characters. Use a plain name like report.pdf."
+    upload_name_required: Enter a file name.
+    upload_name_too_long: This file name is too long. Shorten it and try again.
+    upload_no_file: Choose a file to upload.
+    upload_phase_processing: Preparing transfer...
+    upload_phase_sending: Sending to Guardian...
+    upload_root_path: root folder
+    upload_to: 'To {storage} · {path}'
   guardian-inspector:
     please_select_an_existing_shield: Please select an existing shield list or enter a name for a new one.
   guardian-wizard:
@@ -1353,6 +1473,56 @@ pages:
     tab_activity_short: Activity
     tab_advanced: Advanced
     tab_diagnostics: Diagnostics
+    tab_files: Files
+    files:
+      title: Files
+      lead: Browse, preview, and move files to and from this device.
+      refresh: Refresh
+      upload: Upload
+      dismiss: Dismiss
+      loading: Loading files...
+      open_android_settings: Open Android settings
+      try_again: Try again
+      browser_label: File browser
+      storage_label: Storage
+      search_label: Search files
+      search_placeholder: Search this folder and below
+      search: Search
+      breadcrumbs_label: Folder path
+      show_hidden: Show hidden
+      sort_label: Sort by
+      sort_name: Name
+      sort_size: Size
+      sort_modified: Modified
+      sort_kind: Type
+      sort_ascending: Sort ascending
+      clear_search: Clear search
+      column_name: Name
+      column_size: Size
+      column_modified: Modified
+      column_actions: Actions
+      previous: Previous
+      next: Next
+      transfers_title: Transfers
+      transfers_lead: Uploads and downloads for this device.
+      transfers_empty: No transfers yet.
+      preview: Preview
+      close: Close
+      download: Download
+      cancel_transfer: Cancel transfer
+      upload_title: Upload a file
+      choose_file: Choose file
+      choose_file_hint: Select a file from this device.
+      file_name_label: File name
+      if_exists_label: If a file with this name exists
+      if_exists_rename: Keep both files
+      if_exists_fail: "Stop and don't upload"
+      if_exists_replace: Replace the existing file
+      if_exists_hint: Replacement only happens when you choose it here.
+      uploading: Uploading
+      upload_progress_label: Upload progress
+      cancel: Cancel
+      upload_submit: Upload file
     lead: Accounts, apps, and activity logs for this device.
     protection_status: Protection status
     protection_connected: Connected and protected
