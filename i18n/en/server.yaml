@@ -552,6 +552,12 @@ js:
     reveal_the_escrowed_local_administrator: Reveal the escrowed local Administrator password? This action is logged.
     reveal_the_escrowed_supervisor_password: Reveal the escrowed supervisor password? This action is logged.
     apply_hardware_lockdown_settings_this: Apply hardware lockdown settings? This may change BIOS passwords and boot options.
+    timeline_load_failed: Failed to load screenshots
+    timeline_pause: Pause
+    timeline_play: Play
+    timeline_no_active_window: No active window
+    timeline_nearest_frame_note: No screenshot at this time — showing the nearest frame.
+    timeline_zoom_for_frames: Zoom in to load every frame in this range.
   device-files:
     action_download: Download
     action_open_folder: Open folder
@@ -1795,6 +1801,15 @@ tpl:
       no_active_window: No active window
       active_screenshot_frame: Active Screenshot Frame
       loading_screenshots: Loading screenshots...
+      screenshot_timeline: Screenshot Timeline
+      screenshot_preview: Screenshot preview
+      timeline_zoom_controls: Timeline zoom controls
+      zoom_in: Zoom In
+      zoom_out: Zoom Out
+      fit_all: Fit All
+      jump_to_live: Jump to Live
+      live: Live
+      play: Play
     advanced:
       this_client_is_connection_healthy: This client is connection-healthy. No connection diagnostic alerts match your filters.
       diagnostic_details: Diagnostic Details
