@@ -29,3 +29,11 @@ To validate a sibling product checkout:
 GUARDIAN_PRODUCT_ROOT=../platform \
   python scripts/i18n/manage.py check-usage
 ```
+
+## License
+
+Guardian is source-available under the [Noncommercial Source License 1.0
+(NCSL-1.0)](LICENSE.md). See [LICENSING.md](LICENSING.md) for permitted uses and
+obligations, and [COMMERCIAL-LICENSE.md](COMMERCIAL-LICENSE.md) for commercial
+licensing. Releases published before this licence adoption remain available
+under MIT.
